@@ -1,0 +1,13 @@
+services:
+  endee:
+    image: endeeio/endee-server:latest
+    container_name: endee-server
+    ports:
+      - "8080:8080"
+    environment:
+      NDD_AUTH_TOKEN: ""     # optional auth token
+    volumes:
+      - endee-data:/data
+
+volumes:
+  endee-data:

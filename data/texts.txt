@@ -1,0 +1,5 @@
+Machine learning is a subset of artificial intelligence.
+Python is widely used for data science and AI.
+Endee is a vector database for similarity search.
+Deep learning uses neural networks.
+Semantic search finds meaning, not keywords.
